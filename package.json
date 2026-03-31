@@ -12,15 +12,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/NguyenDinhKhang1100604/DACN_Engademy-Ung_dung_hoc_tieng_anh_thong_minh.git"
+    "url": "git+https://github.com/TouyahNguyen/DACN_Engademy-Ung_dung_hoc_tieng_anh_thong_minh.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/NguyenDinhKhang1100604/DACN_Engademy-Ung_dung_hoc_tieng_anh_thong_minh/issues"
+    "url": "https://github.com/TouyahNguyen/DACN_Engademy-Ung_dung_hoc_tieng_anh_thong_minh/issues"
   },
-  "homepage": "https://github.com/NguyenDinhKhang1100604/DACN_Engademy-Ung_dung_hoc_tieng_anh_thong_minh#readme",
+  "homepage": "https://github.com/TouyahNguyen/DACN_Engademy-Ung_dung_hoc_tieng_anh_thong_minh#readme",
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^5.2.1",
